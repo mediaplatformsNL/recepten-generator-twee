@@ -1,0 +1,23 @@
+{
+  "name": "workspace",
+  "version": "1.0.0",
+  "description": "Website die AI gebruikt om recepten te maken tegen voedselverspilling op basis van ingrediënten uit je koelkast. NextJS frontend, Supabase authenticatie, OpenAI GPT-5 integratie.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mediaplatformsNL/recepten-generator-twee.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/mediaplatformsNL/recepten-generator-twee/issues"
+  },
+  "homepage": "https://github.com/mediaplatformsNL/recepten-generator-twee#readme",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.99.1"
+  }
+}
